@@ -1,20 +1,29 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+## 🚀 Features
 
-# Run and deploy your AI Studio app
+- Responsive Design
+- User Authentication (Login/Signup)
+- OTP Verification
+- Modern UI/UX
+- Fast Performance
+- Mobile Friendly
+- Secure Data Handling
 
-This contains everything you need to run your app locally.
+## 🛠️ Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/3a8d67df-6636-4ddb-bcf1-fdec2bca1d9d
+- HTML5
+- CSS3 / Tailwind CSS
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
 
-## Run Locally
+## 📸 Screenshots
 
-**Prerequisites:**  Node.js
+<img width="895" height="838" alt="image" src="https://github.com/user-attachments/assets/9b3b709c-66b4-4d06-a191-5d3b74b428ed" />
+<img width="1911" height="766" alt="image" src="https://github.com/user-attachments/assets/f40be5d4-c139-46fe-b5bd-0124b2c40358" />
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🌐 Live Demo
+
+
