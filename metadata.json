@@ -1,0 +1,6 @@
+{
+  "name": "NayePankh Foundation",
+  "description": "Complete production-ready web platform for NayePankh Foundation with real authentication, admin dashboards, event bookings, volunteer & internship portals, blogs, and donation calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

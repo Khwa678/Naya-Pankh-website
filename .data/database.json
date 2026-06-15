@@ -1,0 +1,357 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "name": "Prashant Shukla",
+      "email": "admin@nayepankh.org",
+      "role": "admin",
+      "createdAt": "2026-06-15T11:32:56.784Z",
+      "salt": "adminsalt",
+      "passwordHash": "285e97e2edf3517b5a3de9a9df9642a2cbd00141bd33ca65a4af5e5a9ca1971e6116257ca4707bb3f0dbd30baf7e5a9ddc1021529eb14ac4c2f7e8e86c7f19dd"
+    },
+    {
+      "id": "user-1",
+      "name": "Rahul Sharma",
+      "email": "user@nayepankh.org",
+      "role": "user",
+      "createdAt": "2026-06-15T11:32:56.791Z",
+      "salt": "usersalt",
+      "passwordHash": "007822d84a748cd1b9f32a81df40333435dd2cbf9b9e9a48008015578383c3bbbc56086a200f61e511108704f4011501999a32c7fddcda354a9283b747b402e4"
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "vol-1",
+      "name": "Meera Nair",
+      "email": "meera.nair@gmail.com",
+      "phone": "+91 9876543210",
+      "skills": [
+        "Teaching",
+        "Storytelling",
+        "Mentoring"
+      ],
+      "availability": "weekends",
+      "motivation": "I love spending time with children and helping them build confidence in high school English and basic public speaking.",
+      "status": "accepted",
+      "createdAt": "2026-05-14T09:00:00Z"
+    },
+    {
+      "id": "vol-2",
+      "name": "Amit Patel",
+      "email": "amit.patel@hotmail.com",
+      "phone": "+91 8765432109",
+      "skills": [
+        "Social Media",
+        "Photography"
+      ],
+      "availability": "flexible",
+      "motivation": "Want to use my media management skills during weekends to capture the beautiful impact stories of NayePankh Foundation.",
+      "status": "pending",
+      "createdAt": "2026-06-12T14:30:00Z"
+    }
+  ],
+  "internships": [
+    {
+      "id": "int-app-1",
+      "internshipId": "list-1",
+      "title": "Social Media & Growth",
+      "name": "Shreya Gupta",
+      "email": "shreya.g@university.edu",
+      "phone": "+91 7654321098",
+      "education": "B.A. Journalism and Mass Communication, 3rd Year",
+      "resumeFileName": "shreya_gupta_resume.pdf",
+      "resumeUrl": "data:application/pdf;base64,JVBERi0xLjQKJ...",
+      "status": "shortlisted",
+      "createdAt": "2026-06-01T11:00:00Z"
+    }
+  ],
+  "internshipListings": [
+    {
+      "id": "list-1",
+      "title": "Content Writing & Social Media Intern",
+      "department": "Communication & Public Relations",
+      "duration": "2 Months",
+      "type": "remote",
+      "description": "NayePankh Foundation is looking for an enthusiastic storyteller. You will design engaging social media copy, write newsletters, and catalog progress journals from education projects.",
+      "requirements": [
+        "Excellent written English and Hindi copy translation",
+        "Familiarity with Canva and managing Instagram/LinkedIn",
+        "Strong empathy and enthusiasm for volunteer advocacy",
+        "Availability for 12-15 hours a week"
+      ],
+      "responsibilities": [
+        "Develop 3-4 creative social posts weekly",
+        "Draft monthly impact newsletters for our direct donors",
+        "Interview project leaders and transform fields-reports into visual blog stories",
+        "Optimize blog text for basic search visibility"
+      ],
+      "openings": 5
+    },
+    {
+      "id": "list-2",
+      "title": "Web Development & Digital Assets Intern",
+      "department": "Technology",
+      "duration": "3  Months",
+      "type": "hybrid",
+      "description": "Support our engineering team in building secure registration panels, donation gateways, and managing content workflows on the admin dashboard.",
+      "requirements": [
+        "Knowledge of React, Tailwind CSS, and Node.js",
+        "Experience creating functional forms with backend integrations",
+        "Prior GitHub exposure and collaborative merge flows"
+      ],
+      "responsibilities": [
+        "Upgrade visual user dashboards with responsive stats",
+        "Build secure forms with validation",
+        "Integrate search features across blogs and galleries"
+      ],
+      "openings": 2
+    },
+    {
+      "id": "list-3",
+      "title": "Human Resources Coordinator Intern",
+      "department": "Talent Acquisition & Volunteering",
+      "duration": "2 Months",
+      "type": "remote",
+      "description": "Manage applications, vet skill requirements, and schedule onboarding calls for volunteers joining our child education courses.",
+      "requirements": [
+        "Strong conversational and organizational capacity",
+        "Pursuing/completed Bachelor's in Management, Psychology or equivalent",
+        "High promptness in resolving coordinator queries over calls"
+      ],
+      "responsibilities": [
+        "Filter and review volunteer profiles weekly",
+        "Coordinate interview groups and onboarding links",
+        "Draft official verification letters for volunteers"
+      ],
+      "openings": 3
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "title": "Run For Education 5K Marathon",
+      "description": "Join pathbreakers across the city in a 5K charity run to raise awareness and support primary libraries for underprivileged school districts. Registration fees go directly to procuring syllabus books.",
+      "date": "2026-07-20",
+      "time": "06:00 AM - 09:00 AM",
+      "location": "Nehru Park, Chanakyapuri, New Delhi",
+      "image": "https://images.unsplash.com/photo-1502224562085-639556652f33?auto=format&fit=crop&q=80&w=800",
+      "category": "education",
+      "capacity": 300,
+      "registeredCount": 142,
+      "tags": [
+        "Charity Run",
+        "Books",
+        "Primary Education"
+      ]
+    },
+    {
+      "id": "event-2",
+      "title": "NayePankh Skill Summit & Exhibition",
+      "description": "An exhibition showcasing handlooms and clothing designs crafted exclusively by women of our skill-development empowerment centers. Buy items to support independent micro-families directly.",
+      "date": "2026-08-15",
+      "time": "11:00 AM - 07:00 PM",
+      "location": "Pragati Maidan, Hall 4, New Delhi",
+      "image": "https://images.unsplash.com/photo-1489769002244-5393920dfde4?auto=format&fit=crop&q=80&w=800",
+      "category": "empowerment",
+      "capacity": 500,
+      "registeredCount": 88,
+      "tags": [
+        "Handicrafts",
+        "Skill Development",
+        "Exhibition"
+      ]
+    },
+    {
+      "id": "event-3",
+      "title": "GreenWings Tree Plantation Campaign",
+      "description": "Tackle urban deforestation by planting local neem, peepal, and fruit-bearing tree samplings around suburban government parks. We provide tools, seeds, and high-quality soil support.",
+      "date": "2026-09-05",
+      "time": "08:00 AM - 12:00 PM",
+      "location": "Vasant Kunj Community Woods, Delhi",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800",
+      "category": "environment",
+      "capacity": 150,
+      "registeredCount": 64,
+      "tags": [
+        "Eco-friendly",
+        "Tree Plantation",
+        "Delhi Green"
+      ]
+    }
+  ],
+  "eventRegistrations": [
+    {
+      "id": "reg-1",
+      "eventId": "event-1",
+      "eventTitle": "Run For Education 5K Marathon",
+      "name": "Rohan Khanna",
+      "email": "rohan@gmail.com",
+      "phone": "+91 9112233445",
+      "tickets": 2,
+      "createdAt": "2026-06-10T10:15:00Z"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Laying Foundation Blocks: Bridging the Digital Literacy Divide",
+      "slug": "bridging-digital-literacy-divide",
+      "summary": "Explore how NayePankh Foundation builds digital resource corners inside primary government schools, changing the tech paradigm for rural children.",
+      "content": "### Ground Realities of Remote Learning\n\nTechnology has redefined the contours of knowledge. However, when we visit village communities just 70 kilometers outside the capital, we find children in eighth grade who have never booted a computer. Textbook drawings of monitor screens do little to cultivate true computational thinking.\n\nRecognizing this, **NayePankh Foundation** launched the *Bridge-IT Classroom* program. By recycling high-quality refurbished laptops from corporate donors, we construct modular computer rooms.\n\n### Step-by-Step Empowering Framework\n1. **Infrastructure Installation**: Equipping primary state schools with a solar power battery backup, an inventory of 5 fully loaded laptops, and a projectors setup.\n2. **Community Mentor Training**: Educating local high-school graduates in basic system operations, allowing them to lead standard daily computational workshops.\n3. **Immersive Syllabus**: Focusing on hands-on applications—typing drills, online learning, visual slide layout, and initial visual block programming.\n\nCurrently, over 2,500 children use these workstations weekly. Technology ceases to feel like a distant privilege; instead, it is an accessible tool that grants them wings to seek information independently.",
+      "image": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
+      "author": "Prashant Shukla",
+      "category": "Education",
+      "tags": [
+        "Digital Literacy",
+        "Rural Schools",
+        "Laptops Initiative"
+      ],
+      "readTime": "4 Mins",
+      "publishedAt": "2026-04-10T08:00:00Z",
+      "likes": 48,
+      "comments": [
+        {
+          "author": "Kavita Rawat",
+          "content": "This is beautiful! Tech is absolutely necessary in secondary standards.",
+          "date": "2026-04-11T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "blog-2",
+      "title": "Unstoppable Futures: Financial Independence via Creative Crafting",
+      "slug": "financial-independence-creative-crafting",
+      "summary": "Meet the inspiring women of our Dwarka Skill Center who are rewriting their families' financial stories through advanced tailoring, garment layout, and bazaar skills.",
+      "content": "### Redefining Independence For Family Units\n\nDomestic labor is often unrecognized. Millions of women in high-density urban resettlement colonies aspire to support their children's secondary education but lack paths to financial inclusion.\n\nOur **Women's Independence Sewing Cohort** targets physical capacity building. In a six-month intensive course, we offer:\n- Full sewing machine mastery.\n- Pattern drafting for children's uniforms and premium curtains.\n- Basic accounting, e-commerce listing, and price quoting.\n\n### Success Story Focus: Sumitra's Startup\nSumitra entered our training with no prior sewing background. Today, she coordinates a sewing group of four women from our center, supplying school uniforms to three local municipal kindergartens. She earns over ₹18,000 monthly, establishing strong security for her family.\n\nBuying local helps fuel these self-managed systems. When you purchase an item from a NayePankh exhibition, you directly fund sustainable local entrepreneurship!",
+      "image": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=800",
+      "author": "Shreya Gupta",
+      "category": "Women Empowerment",
+      "tags": [
+        "Tailoring",
+        "Empowerment",
+        "Micro-loans"
+      ],
+      "readTime": "5 Mins",
+      "publishedAt": "2026-05-22T10:30:00Z",
+      "likes": 56,
+      "comments": []
+    },
+    {
+      "id": "blog-3",
+      "title": "Transforming Plastic Waste into Desks for Children",
+      "slug": "waste-plastic-children-desks",
+      "summary": "Our GreenWings team collects single-use plastics and works with processing plants to mold safe, durable desks for schools undergoing textbook transformations.",
+      "content": "### The Double Crisis: Waste and Infrastructure\n\nEvery day, Delhi generates tons of plastic waste. Simultaneously, hundreds of rural schools lack standard desk-and-chair setups. Children sit on cold concrete floors for six hours daily, leading to chronic back strains and severe focus exhaustion.\n\n*Desks-from-Debris* is our custom action loop that addresses both environmental recovery and child welfare.\n\n### How it Works\nWe host public collection cycles across housing societies, collecting heavy shopping bags, milk jugs, and PET bottles. Our industrial plastic partner sterilizes, shreds, and compresses this plastic waste under heavy heat to form rigid panels. Finally, carpentry units wrap these sturdy blocks around light metal frames to create compact, robust double-seater desks.\n\nEach double desk upcycles approximately **24 kilograms of plastic waste**. \n\nOver 1,200 recycled desks have already been shipped to rural schools, providing a clean, posture-safe learning environment for children.",
+      "image": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&q=80&w=800",
+      "author": "Amit Patel",
+      "category": "Environment",
+      "tags": [
+        "Upcycling",
+        "Clean Delhi",
+        "Syllabus Infrastructure"
+      ],
+      "readTime": "3 Mins",
+      "publishedAt": "2026-06-05T14:00:00Z",
+      "likes": 39,
+      "comments": []
+    }
+  ],
+  "donations": [
+    {
+      "id": "don-1",
+      "donorName": "Vikram Malhotra",
+      "donorEmail": "vikram@yahoo.com",
+      "amount": 15000,
+      "program": "education",
+      "paymentMethod": "UPI/Card",
+      "status": "success",
+      "date": "2026-06-01T15:24:00Z",
+      "isAnonymous": false,
+      "message": "Keep up the excellent transparent work with primary school computer setups!"
+    },
+    {
+      "id": "don-2",
+      "donorName": "Anjali Gupta",
+      "donorEmail": "anjali@gmail.com",
+      "amount": 5000,
+      "program": "women_empowerment",
+      "paymentMethod": "Card",
+      "status": "success",
+      "date": "2026-06-08T18:40:00Z",
+      "isAnonymous": false,
+      "message": "Supporting Sumitra and other self-starting sewing groups!"
+    },
+    {
+      "id": "don-3",
+      "donorName": "Friend of NayePankh",
+      "donorEmail": "anon@nayepankh.org",
+      "amount": 2500,
+      "program": "general",
+      "paymentMethod": "NetBanking",
+      "status": "success",
+      "date": "2026-06-12T09:15:00Z",
+      "isAnonymous": true
+    }
+  ],
+  "feedback": [
+    {
+      "id": "feed-1",
+      "name": "Sanjay Dixit",
+      "email": "sanjay@outlook.com",
+      "subject": "CSR Collaboration Inquiry",
+      "message": "We would love to explore a corporate partnership in CSR to fund laptops for local schools. Please connect our HR office with your team leaders.",
+      "status": "unread",
+      "createdAt": "2026-06-10T11:45:00Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "email": "volunteer.nayepankh@gmail.com",
+      "subscribedAt": "2026-06-01T08:00:00Z"
+    }
+  ],
+  "stats": {
+    "livesImpacted": 15420,
+    "volunteersMobilized": 1850,
+    "mealsServed": 45000,
+    "treesPlanted": 8200
+  },
+  "volunteerLogs": [
+    {
+      "id": "log-1",
+      "email": "user@nayepankh.org",
+      "activityName": "Computer Lab Setup & Internet Routing",
+      "date": "2026-06-02",
+      "hours": 12,
+      "category": "Technology",
+      "status": "approved"
+    },
+    {
+      "id": "log-2",
+      "email": "user@nayepankh.org",
+      "activityName": "Run For Education 5K Logistics Support",
+      "date": "2026-06-10",
+      "hours": 5,
+      "category": "Events",
+      "status": "approved"
+    },
+    {
+      "id": "log-3",
+      "email": "user@nayepankh.org",
+      "activityName": "Classroom English Reading Circles",
+      "date": "2026-06-12",
+      "hours": 8,
+      "category": "Education",
+      "status": "approved"
+    },
+    {
+      "id": "log-4",
+      "email": "meera.nair@gmail.com",
+      "activityName": "High School English & Accent Mentorship",
+      "date": "2026-05-20",
+      "hours": 16,
+      "category": "Education",
+      "status": "approved"
+    }
+  ]
+}
